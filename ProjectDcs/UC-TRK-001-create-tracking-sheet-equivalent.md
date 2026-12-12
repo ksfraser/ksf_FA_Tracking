@@ -1,6 +1,6 @@
 # UC-TRK-001 — Create Tracking Sheet Equivalent
 
-@BABOK Related: (standalone import — no BR ancestor) — imported from Mantis #0000129
+@BABOK Related: UC-TRK-001, UAT--TRK-001
 Status: Imported (new / open) — needs review
 Module: ksf_FA_Tracking
 Imported as: Use Case (Mantis type: IDEA)
