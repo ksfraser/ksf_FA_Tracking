@@ -7,7 +7,7 @@ $baseDir = dirname($vendorDir);
 
 return array(
     'PhpParser\\' => array($vendorDir . '/nikic/php-parser/lib/PhpParser'),
-    'Ksfraser\\Tracking\\Tests\\' => array($baseDir . '/tests'),
-    'Ksfraser\\Tracking\\' => array($baseDir . '/src/Ksfraser/Tracking'),
+    'Ksfraser\\Tests\\' => array($baseDir . '/tests'),
+    'Ksfraser\\' => array($baseDir . '/src/Ksfraser'),
     'DeepCopy\\' => array($vendorDir . '/myclabs/deep-copy/src/DeepCopy'),
 );

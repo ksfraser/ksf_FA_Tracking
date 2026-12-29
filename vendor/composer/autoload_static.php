@@ -18,8 +18,8 @@ class ComposerStaticInit1fba90d7fb216719ca8feb0cbd9acd52
         ),
         'K' => 
         array (
-            'Ksfraser\\Tracking\\Tests\\' => 24,
-            'Ksfraser\\Tracking\\' => 18,
+            'Ksfraser\\Tests\\' => 15,
+            'Ksfraser\\' => 9,
         ),
         'D' => 
         array (
@@ -32,13 +32,13 @@ class ComposerStaticInit1fba90d7fb216719ca8feb0cbd9acd52
         array (
             0 => __DIR__ . '/..' . '/nikic/php-parser/lib/PhpParser',
         ),
-        'Ksfraser\\Tracking\\Tests\\' => 
+        'Ksfraser\\Tests\\' => 
         array (
             0 => __DIR__ . '/../..' . '/tests',
         ),
-        'Ksfraser\\Tracking\\' => 
+        'Ksfraser\\' => 
         array (
-            0 => __DIR__ . '/../..' . '/src/Ksfraser/Tracking',
+            0 => __DIR__ . '/../..' . '/src/Ksfraser',
         ),
         'DeepCopy\\' => 
         array (
